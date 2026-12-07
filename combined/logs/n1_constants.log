@@ -1,0 +1,42 @@
+replication formula agrees with the Faber polynomials for m<=12, n<=20: True
+finite range: (F1) 387 values, (F2) 4027 inequalities, (F3) 463 inequalities, failures: []
+N_k(1), N_k(2) for k<=10: [(1, 276, 1771), (2, 4095, 94484), (3, 33605, 1809594), (4, 196883, 21296876), (5, 924491, 184786375), (6, 3724376, 1294686207), (7, 13404880, 7727042113), (8, 44146595, 40656515438), (9, 135149371, 193081642542), (10, 389274228, 841842355775)]
+Ramond index: beta_k for k<=10 = [24, 24, 95, 1, 143, 1, 262, -213, 453, -261] ; signs as claimed for all k <= 3000
+G_2 = g(2i) = 286751.314 (claim <= 286751.32); |delta_N| <= Delta(N) for N<=3000: True
+delta-bar: N=1,2,4,9,10,20 -> ['0.10038', '0.0056396', '0.0011246', '0.00011137', '4.1925e-5', '7.7677e-7']  delta-bar(400) = 6.72e-28
+eta-bar:   N=1,2,4,9,10,20 -> ['0.0028076', '0.0028076', '0.0028076', '2.5922e-5', '2.5922e-5', '1.1046e-6']  eta-bar(5) = 0.00019055
+Delta^+(3001) = 2.44e-67 (claim <= 2.5e-67)
+eta_M bound at M=3001: 5.77e-73 (claim <= 5.8e-73)
+B0 = 1.103475 (claim <= 1.103476), omega_10 = 0.0107986 (claim <= 0.010799)
+C1 = 1.0002746 (claim <= 1.0002747), rho_main(10) = 0.3724773 (claim <= 0.372478), sum = 0.3832759 (< 0.38328)
+pi_10 = 4.35e-6 (claim <= 4.35e-6); factors 0.5604095 and 1.003243 (claims 0.560415, 1.003243)
+C2(10) = 0.9973731 (claim >= 0.997373); min_{m<=3000} C(m) e^{pi(1-2^-1/2)/sqrt(m+1)} = 1.01694 (claim 1.0169)
+k-monotonicity (light): min ratio at k=10: 1.04716 (claim 1.0471); at k=2000: 1.07276 (claim 1.0727)
+Theta = 1.41421356 (claim <= 1.4142136), D(e^{-pi/4}) = 1.18623635 (claim <= 1.1862364), T*_k e^{-4pi k} <= 1.41423 (claim 1.41423)
+g^+(1) = 0.5226298, m_1 = 534.969, sum N kappa(N) e^{-2pi N} = 0.5299196, D(e^{-2pi}) = 1.0; |g(Vs)| <= 32.0; prod factor 0.7097576; f_k bound 1.065715 (claims 0.52263, 534.969, 0.52992, 1.0000068, 32.0, 0.70976, 1.06571)
+(1+eta-bar(1))(1+delta-bar(1))/2 = 0.551736 (claim 0.5521)
+envelope at (9.875, 1.6818): E1=5.04e-55 E2=1.2817e-16 E3=8.2432e-8 E=8.2432e-8 (claim <= 8.25e-8)
+envelope at (2.875, 1.6818): E1=1.09e-16 E2=0.00076794 E3=0.67284 E=0.6736 (claim <= 0.6737)
+envelope at (0.875, 2.1147): E1=4.35e-9 E2=0.14243 E3=0.036657 E=0.17908 (claim <= 0.1791)
+derivative bounds at the corner (second-column E2 entry at mu=infinity): ['-15.33', '-13.09', '-5.163', '-4.291', '-14.1', '-1.79'] (claims -15.33,-12.52,-5.16,-3.71,-14.10,-1.79)
+heavy j-monotonicity (mu0=9.875, r0=1.682): smallest margin 0.006676 (claim 0.00668); E at r0+20 = 1.09e-5503
+heavy j-monotonicity (mu0=2.875, r0=3.0): smallest margin 0.005932 (claim 0.00593); E at r0+20 = 9.34e-1804
+heavy j-monotonicity (mu0=0.875, r0=4.0): smallest margin 0.005447 (claim 0.00545); E at r0+20 = 7.3e-596
+heavy k-monotonicity: 0.3263/1.6737 (1/2-e^{-pi sqrt8}) e^{pi sqrt 8} = 704.415
+T_inf = 120.8937 (claim <= 120.894), T_R = 2.967 (claim <= 2.967)
+  k=50: true relative error 0.000547, E_beta = 0.339
+  k=100: true relative error 1.97e-5, E_beta = 0.00648
+  k=200: true relative error 1.97e-7, E_beta = 6.27e-5
+  k=500: true relative error 2.14e-11, E_beta = 9.6e-9
+  k=1000: true relative error 7.29e-16, E_beta = 4.6e-13
+  k=3000: true relative error 4.96e-27, E_beta = 5.42e-24
+M(nu)/M(nu-1) > (1+E+(nu-1))/(1-E+(nu)) for 80<=k<=3000: True
+tail at k=3001: 3 sqrt2 sqrt(nu) E+(nu-1) = 1.63e-20 (claim < 1.7e-20)
+  epsilon'_80 = 0.945
+  epsilon'_100 = 0.322
+  epsilon'_200 = 0.00618
+  epsilon'_400 = 2.22e-5
+  epsilon'_1000 = 1.95e-10
+  epsilon'_3000 = 6.96e-21
+sqrt(nu) E+(nu) decreasing on integer grid 79..3001: True
+time 51 s; ALL N=1 CONSTANTS CHECKED

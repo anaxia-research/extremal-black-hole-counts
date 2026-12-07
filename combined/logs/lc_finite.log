@@ -1,0 +1,7 @@
+bosonic: p_k(n)^2 > p_k(n-1)p_k(n+1) for k <= 40, 2 <= n <= 8k+1: True  (8 s)
+   also n <= 13 for k = 1: True
+N=1: N_k(j)^2 > N_k(j-1)N_k(j+1) for k <= 40, 2 <= j <= (8k+1, or 20k+1 if k<=2): True  (10 s)
+   also j <= 44 for k = 1, j <= 30 for k = 3, j <= 36 for k = 4: True True True
+Ramond: R_k(n)^2 > R_k(n-1)R_k(n+1) for k <= 60, 2 <= n <= k+1: True; small cases n<=7, k<=5: True  (10 s)
+evidence: R_k(n)^2 > R_{k-1}(n)R_{k+1}(n) for 2<=k<60, 1<=n<68: True; h_n^2 > h_{n-1}h_{n+1} for k<=60, 2<=n<67: True
+time 10 s

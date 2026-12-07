@@ -1,0 +1,18 @@
+S = zeta(3/2)^2-1 = 5.8245, 2 sqrt2 S = 16.4742, delta_1 <= 0.03076, delta_5 <= 1.304e-5
+eta_5 = 2.579e-6 (claim <= 2.8e-6)
+C1 = 1.000028651 (claim <= 1.0000287)
+beta_10 = 0.0005354 (claim <= 5.36e-4), beta'_10 = 0.06644 (claim <= 0.0665); both decrease on [10,2000]
+C1 (4/3)^(3/4) e^{-2pi/sqrt18} = 0.2821911; + beta_10 = 0.2827265 (claim < 0.28273)
+t in {2,3}: C1 2^(3/4) e^{-pi sqrt(20/3)} + beta_10 = 0.00104
+light factors: 1-r-r^2-r^12/(1-r) = 0.6373334, pi_10 = 6.12e-7, lower = 0.6373328; upper = 1.001951
+monotonicity in n (light): 0.63733/rho = 2.2542 > 1.00196
+C2(10) = 0.933529 (claim >= 0.9335); 1-C2(2000) = 1.48e-21 (claim <= 1.5e-21)
+k-monotonicity (light): min ratio with constants at k=10: 1.06623 (claim >= 1.0662); at k=2000: 1.15022 (claim >= 1.1502)
+small alpha: f(2000) = 2.45e-85 (claim <= 2.5e-85), D_2000 = 2.96e-21 (claim <= 2.97e-21), 2pi/sqrt(2001) = 0.1405
+a priori: max_{k<=300} Z_k(2i)-bound / e^{4 pi k} = 1.001647 (claim <= 1.00165); J(i)-e^{2pi} = 448.508 (< 449)
+envelope at (23/24, 8^(1/4)): E1=0.1117 E2=0.1037 E3=0.2962 E=0.5115 (claims 0.1118, 0.1037, 0.2962, 0.5116)
+E e^{mu r^2} at (23/24, sqrt 8) = 1.7e-6 (claim 1.7e-6)
+E decreasing in r and in mu on grids: True
+heavy n-monotonicity: smallest margin on 20000 intervals of [8^(1/4), 8^(1/4)+20] = 0.01335 (claim 0.0133); E at end = 2.48e-889
+c(N) strictly increasing for N < 1000 (exact); max_{N<=400} |c(N)/A(N)-1| / (2 sqrt2 S e^{-2pi sqrt N}) = 0.05513
+ALL BOSONIC CONSTANTS CHECKED
