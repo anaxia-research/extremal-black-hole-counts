@@ -1,0 +1,9 @@
+m= 1: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 2: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 3: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 4: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 5: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 7: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m= 8: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m=11: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True
+m=13: all c(n,l) with n<=6 integral: True; (-1)^l c(n,l) > 0 for all n>=1, 4mn-l^2>0, n<=6: True

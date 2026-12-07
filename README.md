@@ -129,3 +129,11 @@ All files are in `part4/`. Run everything with `sh part4/run_all.sh`.
 ## Further parts
 
 Further parts of the programme will be added here.
+
+## Combined paper: Black Hole Counts in Extremal Three-Dimensional Gravity
+
+The folder `combined/` holds the programs and output logs for the combined paper
+*Black Hole Counts in Extremal Three-Dimensional Gravity* (D. Bhattacharjee and C. Demetriades),
+which joins Parts I–IV and adds integrality and signs of the nine extremal N=2 elliptic genera,
+2-adic valuations of the Ramond coefficients, and log-concavity of the black hole counts.
+`combined/README.txt` maps each item of Appendix B of the paper to its program and log.

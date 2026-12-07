@@ -1,0 +1,46 @@
+m= 1  N0=200  polar terms=1  max|phi| at Im tau=1/2 <= 36.52  T <= 115.5
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 10
+      (A) 1004 coefficients with n <= 52, D > 0 checked exactly: signs OK
+      (B) 3344 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 2.353e-06  -> True
+      (C) tail t >= 4.00e+2: envelope sum 3.14e-259, all log-derivatives negative: True
+m= 2  N0=200  polar terms=1  max|phi| at Im tau=1/2 <= 2.885e+3  T <= 2.776e+4
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 22
+      (A) 535 coefficients with n <= 27, D > 0 checked exactly: signs OK
+      (B) 3344 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 1.171e-05  -> True
+      (C) tail t >= 4.00e+2: envelope sum 2.74e-255, all log-derivatives negative: True
+m= 3  N0=200  polar terms=1  max|phi| at Im tau=1/2 <= 1.344e+5  T <= 3.472e+6
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 34
+      (A) 391 coefficients with n <= 19, D > 0 checked exactly: signs OK
+      (B) 3344 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 4.881e-05  -> True
+      (C) tail t >= 4.00e+2: envelope sum 3.49e-252, all log-derivatives negative: True
+m= 4  N0=200  polar terms=1  max|phi| at Im tau=1/2 <= 5.995e+6  T <= 3.924e+8
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 46
+      (A) 317 coefficients with n <= 15, D > 0 checked exactly: signs OK
+      (B) 3344 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 2.266e-04  -> True
+      (C) tail t >= 4.00e+2: envelope sum 1.60e-249, all log-derivatives negative: True
+m= 5  N0=200  polar terms=2  max|phi| at Im tau=1/2 <= 2.604e+8  T <= 4.179e+10
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 58
+      (A) 291 coefficients with n <= 13, D > 0 checked exactly: signs OK
+      (B) 3344 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 5.106e-03  -> True
+      (C) tail t >= 4.00e+2: envelope sum 3.81e-247, all log-derivatives negative: True
+m= 7  N0=450  polar terms=3  max|phi| at Im tau=1/2 <= 4.670e+11  T <= 4.266e+14
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 82
+      (A) 603 coefficients with n <= 19, D > 0 checked exactly: signs OK
+      (B) 2939 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 6.277e-06  -> True
+      (C) tail t >= 4.00e+2: envelope sum 4.42e-189, all log-derivatives negative: True
+m= 8  N0=450  polar terms=3  max|phi| at Im tau=1/2 <= 1.946e+13  T <= 4.168e+16
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 94
+      (A) 590 coefficients with n <= 18, D > 0 checked exactly: signs OK
+      (B) 2939 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 3.800e-04  -> True
+      (C) tail t >= 4.00e+2: envelope sum 2.02e-160, all log-derivatives negative: True
+m=11  N0=900  polar terms=5  max|phi| at Im tau=1/2 <= 1.357e+18  T <= 3.595e+22
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 130
+      (A) 1131 coefficients with n <= 25, D > 0 checked exactly: signs OK
+      (B) 2592 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 4.901e-07  -> True
+      (C) tail t >= 4.00e+2: envelope sum 6.49e-111, all log-derivatives negative: True
+m=13  N0=900  polar terms=6  max|phi| at Im tau=1/2 <= 2.258e+21  T <= 3.129e+26
+      (A0) polar part of the integral polynomial = extremal polar polynomial: True; c(0,0) = 154
+      (A) 1020 coefficients with n <= 22, D > 0 checked exactly: signs OK
+      (B) 2592 subintervals of [sqrt(N0), 4.00e+2]: max envelope ratio 3.649e-03  -> True
+      (C) tail t >= 4.00e+2: envelope sum 3.66e-92, all log-derivatives negative: True
+CONJECTURE g4:conj:sign HOLDS FOR ALL NINE LEVELS: True  time 22 s

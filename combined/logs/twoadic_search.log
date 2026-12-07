@@ -1,0 +1,4 @@
+series done 55.9
+N = 4000000 time 58.8
+largest v2(b1)-v2(b2) over odd n: 8 (73727, 18, 10)
+counterexamples (n, v2 b1, v2 b2, v2 h_n(1), v2 h_n(2)): [] 0

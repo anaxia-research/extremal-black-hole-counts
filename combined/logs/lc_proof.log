@@ -1,0 +1,5 @@
+derivative bounds (must be <= -lam resp. < 0): {'bos_dmu': -1.795, 'bos_dr': -7.236, 'ns_dmu': -1.79, 'ns_dr': -1.595, 'ram_dmu': -1.32, 'ram_dr_k2': -6.621, 'ram_dr_k1': -1.771}
+bos: (a)+(b) k <= 40: failures [] ; (c) k > 40: lhs 4.18e-30 < rhs 3.11 : True   [3 s]
+ns: (a)+(b) k <= 40: failures [] ; (c) k > 40: lhs 9.92e-36 < rhs 1.55 : True   [5 s]
+ram: (a)+(b) k <= 60: failures [] ; (c) k > 60: lhs 4.30e-44 < rhs 2.10 : True   [9 s]
+HEAVY-REGIME LOG-CONCAVITY VERIFIED: True

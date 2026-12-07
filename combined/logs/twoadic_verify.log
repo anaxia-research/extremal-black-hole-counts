@@ -1,0 +1,6 @@
+identities checked exactly to order x^400 (4.5 s)
+n < 1000000: part (b) lower bounds hold: True; equality attained in classes [0, 1, 2, 3, 4, 5, 6, 7]
+max v2(b_1(n-1)) = 57 (so r <= 6 suffices: 12*6 = 72 > 57)
+max gaps v2(b1(n-1)) - v2(b_r(n-r)) for r=2..6: {2: 8, 3: 12, 4: 15, 5: 16, 6: 19}  (allowed 12(r-1))
+part (a) holds for all k >= 1 and all n < 1000000: True
+time 25.1 s

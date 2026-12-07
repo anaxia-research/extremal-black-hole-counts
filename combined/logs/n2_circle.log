@@ -1,0 +1,9 @@
+C_G = 3.0314511, G_max = 1.6301768, C_GT = 34.774939, (GT)_max = 8.2289996, C_U = 1.6396945 (sigma bound 1.876199)
+tail bound beyond n=400: 2.22e-210
+L  at N=20000: Q_J=0.97491  E_ray=8.6e-96 E_T=0.2706 E_H=1.5e-93 E_beta=0.0 E_min=3.0e-31 24N=1.7e-184  total=0.2706 (claimed <= 0.271)  eps*Dmin=0.158874
+   max of the total ratio on a log grid of 200 values of N in [2e4, 1e24]: 0.270598
+R2 at N=20000: Q_J=0.90514  E_ray=2.3e-94 E_T=0.081653 E_H=3.3e-93 E_beta=6.3e-91 E_min=7.1e-29 24N=0.0  total=0.081653 (claimed <= 0.082)  eps*Dmin=0.158874
+   max of the total ratio on a log grid of 200 values of N in [2e4, 1e24]: 0.0816535
+R1 at N=20000: Q_J=0.79254  E_ray=6.5e-93 E_T=0.26377 E_H=8.9e-92 E_beta=0.0 E_min=6.0e-27 24N=0.0  total=0.26377 (claimed <= 0.264)  eps*Dmin=0.158874
+   max of the total ratio on a log grid of 200 values of N in [2e4, 1e24]: 0.263766
+ALL CIRCLE-METHOD BOUNDS HOLD
