@@ -2,7 +2,7 @@
 
 Code and computation logs for the series *Black Hole Counts in Three-Dimensional Gravity*.
 
-**Paper:** *Black Hole Counts in Extremal Three-Dimensional Gravity*, [alphaXiv](https://www.alphaxiv.org/abs/2612.black-hole-counts-extremal-three-dimensional-gravity) (27 December 2026).
+**Paper:** *Black Hole Counts in Extremal Three-Dimensional Gravity*, [alphaXiv](https://www.alphaxiv.org/abs/2612.black-hole-counts-extremal-three-dimensional-gravity), DOI [10.83249/5rwf-b826](https://doi.org/10.83249/5rwf-b826) (27 December 2026).
 
 **Authors**
 
