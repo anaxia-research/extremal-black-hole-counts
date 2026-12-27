@@ -2,6 +2,14 @@
 
 Code and computation logs for the series *Black Hole Counts in Three-Dimensional Gravity*.
 
+**Paper:** *Black Hole Counts in Extremal Three-Dimensional Gravity*, [alphaXiv](https://www.alphaxiv.org/abs/2612.black-hole-counts-extremal-three-dimensional-gravity) (27 December 2026).
+
+**Authors**
+
+- **Deep Bhattacharjee** (head of the project and corresponding author), formerly Electro-Gravitational Space Propulsion Laboratory (EGSPL), Bhubaneswar, Odisha, India, and formerly University of Calcutta (Heramba Chandra College), Kolkata, India. d.bhattacharjee@erl-forschung.de. ORCID [0000-0003-0466-750X](https://orcid.org/0000-0003-0466-750X)
+- **Catherine Demetriades**, Physicist, CERN, Geneva, Switzerland, and Physicist and Founder, CXAI Technology (Autizmo), Cyprus.
+- **Ushashi Bhattacharya**, formerly National Taiwan University, Taipei, Taiwan. ORCID [0009-0002-2254-3914](https://orcid.org/0009-0002-2254-3914)
+
 ## Part I: Positivity for every extremal partition function
 
 Witten's extremal partition function `Z_k` (central charge `c = 24k`) is the unique modular function
@@ -133,7 +141,9 @@ Further parts of the programme will be added here.
 ## Combined paper: Black Hole Counts in Extremal Three-Dimensional Gravity
 
 The folder `combined/` holds the programs and output logs for the combined paper
-*Black Hole Counts in Extremal Three-Dimensional Gravity* (D. Bhattacharjee and C. Demetriades),
+*Black Hole Counts in Extremal Three-Dimensional Gravity* (D. Bhattacharjee, C. Demetriades and U. Bhattacharya; [alphaXiv](https://www.alphaxiv.org/abs/2612.black-hole-counts-extremal-three-dimensional-gravity)),
 which joins Parts I–IV and adds integrality and signs of the nine extremal N=2 elliptic genera,
 2-adic valuations of the Ramond coefficients, and log-concavity of the black hole counts.
 `combined/README.txt` maps each item of Appendix B of the paper to its program and log.
+
+The inequality `v2(h_n(k)) >= v2(h_n(1))` for the Ramond coefficients, checked here for all `k` and `n < 10^6`, does not hold for every `n`: it fails at `k = 2`, `n = 171527782402`, where the valuations are 55 and 56. The paper therefore no longer states it as a conjecture.

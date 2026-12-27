@@ -55,12 +55,13 @@ n2_sign_proof.py      Theorem J: polar parts of the integral polynomials P_m (Th
                       for D < N0, and the envelope on all D >= N0 (subintervals and monotone tail).
 n2_sign_check.py      Comparison of the main terms with exact coefficients (normalisation check).
 twoadic_verify.py     Theorem K: identities of Lemma 33.3 to order x^400 (exact), the bounds for n < 10^6,
-                      and Conjecture 32.7 for all k and n < 10^6 (arithmetic modulo 2^63).
+                      and v2(h_n(k)) >= v2(h_n(1)) for all k and n < 10^6 (arithmetic modulo 2^63);
+                      this inequality fails at k = 2, n = 171527782402.
 twoadic_search.py     Largest v2(b1(n-1)) - v2(b2(n-2)) over odd n below the argument (4000000 in the log).
 lc_envelopes.py       Error envelopes of Theorems B(i), D(ii), G and the exact main terms (ball arithmetic).
 lc_proof.py           Theorem L, heavy regimes: direct range, monotone tail, corner argument for large k.
 lc_finite.py          Theorem L, light ranges: exact p_k(n) (k <= 40), N_k(j) (k <= 40), R_k(n) and h_n
-                      (k <= 60); also the data for the open parts of Conjecture 32.6.
+                      (k <= 60); also the data for the parts of Conjecture 32.6 not covered by Theorem L.
 
 Requirements
 ------------
